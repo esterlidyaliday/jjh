@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tuylacake Cake & Bakery - Freshly Baked with Love Since 1945</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@700;800&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+
+  <header class="navbar">
+    <div class="container">
+
+      <div class="logo">
+        <img src="placeholder-logo-pojok.jpg" alt="Logo Tuylacake" class="logo-img" />
+      </div>
+
+      <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+      <label for="menu-toggle" class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+      <nav>
+        <a href="#beranda">Home</a>
+        <a href="#tentang">About</a>
+        <a href="#produk">Signature</a>
+        <a href="#galeri">Gallery</a>
+        <a href="#testimoni">Testimonials</a>
+        <a href="#kontak">Contact</a>
+      </nav>
+
+      <a href="https://wa.me/6281234567890" class="btn btn-wa navbar-wa" target="_blank">
+        Order Now
+      </a>
+    </div>
+  </header>
+
+  <section class="hero" id="beranda">
+    <div class="container">
+      <div class="hero-content">
+
+        <div class="hero-text">
+          <p class="hero-tag">Since 1945</p>
+          <h1>Handcrafted Cakes & <span class="highlight">Fresh Pastries Every Day</span></h1>
+          <p class="subtitle">
+            Nikmati berbagai cake, cupcake, pastry, dan dessert premium yang dibuat menggunakan bahan berkualitas dengan resep turun-temurun sejak 1945.
+          </p>
+          <div class="hero-buttons">
+
+            <a href="https://wa.me/6281234567890" class="btn btn-wa" target="_blank">
+              Order Now
+            </a>
+            <a href="#produk" class="btn btn-outline">See Menu</a>
+          </div>
+        </div>
+
+        <img src="placeholder-hero-cake.jpg" alt="Signature Cake Tuylacake" class="hero-banner" />
+
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="tentang">
+    <div class="container">
+      <div class="about-grid">
+
+        <div class="about-images">
+          <img src="placeholder-about-process.jpg" alt="Proses Pembuatan Cake" class="img-main" />
+          <img src="placeholder-about-result.jpg" alt="Hasil Bakery Tuylacake" class="img-small" />
+
+          <div class="experience-badge">
+            <strong>80+</strong>
+            <span>Years of<br>Craft</span>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <p class="section-tag">About Us</p>
+          <h2 class="about-title">Made with Passion,<br><span class="highlight">Served with Love</span></h2>
+          <p class="about-description">
+            Sejak tahun 1945, Tuylacake Cake & Bakery menghadirkan cake, cupcake, pastry, dan dessert dengan cita rasa klasik Eropa yang dipadukan sentuhan premium masa kini. Setiap adonan diolah dengan tangan oleh para baker berpengalaman, menggunakan mentega pilihan dan bahan-bahan segar tanpa kompromi kualitas.
+          </p>
+          <p class="about-description">
+            Bagi kami, membuat kue bukan sekadar proses produksi, melainkan warisan resep dan cinta yang diturunkan dari generasi ke generasi. Setiap gigitan adalah cerita kehangatan yang lahir dari dapur artisan kami.
+          </p>
+
+          <ul class="about-checks">
+            <li>
+
+              <svg viewBox="0 0 24 24" fill="none" stroke="var(--warna-utama)" stroke-width="3" stroke-linecap="round"
+                stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Fresh Ingredients</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="var(--warna-utama)" stroke-width="3" stroke-linecap="round"
+                stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Handmade Everyday</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="var(--warna-utama)" stroke-width="3" stroke-linecap="round"
+                stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Premium Butter</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="var(--warna-utama)" stroke-width="3" stroke-linecap="round"
+                stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>No Preservatives</span>
+            </li>
+          </ul>
+
+          <a href="#produk" class="btn btn-outline-dark" style="margin-top: 12px;">Lihat Produk</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="products" id="produk">
+    <div class="container">
+
+      <p class="section-tag">Signature Products</p>
+      <h2 class="section-title">Our Signature Bakery</h2>
+      <p class="section-subtitle">Koleksi cake, cupcake, dan pastry andalan yang menjadi favorit pelanggan kami.</p>
+
+      <div class="product-grid">
+
+        <div class="product-card">
+          <div class="product-img-wrapper">
+
+            <img src="placeholder-produk1-classic-chocolate-cake.jpg" alt="Classic Chocolate Cake" class="product-img" onclick="bukaModal(this.src)" />
+
+            <div class="product-badge">Best Seller</div>
+          </div>
+          <div class="product-info">
+            <h3>Classic Chocolate Cake</h3>
+            <p>Cake cokelat lembut dengan lapisan ganache premium, dipanggang dengan resep klasik yang menghadirkan rasa cokelat yang kaya dan mendalam.</p>
+            <div class="product-footer">
+
+              <span class="price">Rp 145.000</span>
+
+              <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20memesan%20Classic%20Chocolate%20Cake" class="btn-order"
+                target="_blank">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img-wrapper">
+            <img src="placeholder-produk2-red-velvet-cake.jpg" alt="Red Velvet Cake" class="product-img" onclick="bukaModal(this.src)" />
+            <div class="product-badge">Favorit</div>
+          </div>
+          <div class="product-info">
+            <h3>Red Velvet Cake</h3>
+            <p>Perpaduan lembutnya red velvet dengan cream cheese frosting yang creamy, menghadirkan keseimbangan rasa manis dan sedikit asam yang elegan.</p>
+            <div class="product-footer">
+              <span class="price">Rp 150.000</span>
+              <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20memesan%20Red%20Velvet%20Cake" class="btn-order"
+                target="_blank">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img-wrapper">
+            <img src="placeholder-produk3-strawberry-cupcake.jpg" alt="Strawberry Cupcake" class="product-img" onclick="bukaModal(this.src)" />
+            <div class="product-badge new">Baru</div>
+          </div>
+          <div class="product-info">
+            <h3>Strawberry Cupcake</h3>
+            <p>Cupcake lembut dengan topping buttercream strawberry segar, cocok menjadi hadiah manis atau teman minum teh sore Anda.</p>
+            <div class="product-footer">
+              <span class="price">Rp 35.000</span>
+              <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20memesan%20Strawberry%20Cupcake" class="btn-order"
+                target="_blank">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img-wrapper">
+            <img src="placeholder-produk4-butter-croissant.jpg" alt="Butter Croissant" class="product-img" onclick="bukaModal(this.src)" />
+          </div>
+          <div class="product-info">
+            <h3>Butter Croissant</h3>
+            <p>Croissant klasik ala Eropa dengan lapisan renyah berlapis-lapis dan aroma mentega premium yang khas, dipanggang segar setiap pagi.</p>
+            <div class="product-footer">
+              <span class="price">Rp 28.000</span>
+              <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20memesan%20Butter%20Croissant" class="btn-order"
+                target="_blank">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img-wrapper">
+            <img src="placeholder-produk5-fruit-danish.jpg" alt="Fruit Danish" class="product-img" onclick="bukaModal(this.src)" />
+          </div>
+          <div class="product-info">
+            <h3>Fruit Danish</h3>
+            <p>Pastry berlapis dengan isian custard lembut dan topping buah segar pilihan, memberikan sentuhan manis alami di setiap gigitan.</p>
+            <div class="product-footer">
+              <span class="price">Rp 32.000</span>
+              <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20memesan%20Fruit%20Danish" class="btn-order"
+                target="_blank">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img-wrapper">
+            <img src="placeholder-produk6-cheese-tart.jpg" alt="Cheese Tart" class="product-img" onclick="bukaModal(this.src)" />
+            <div class="product-badge">Premium</div>
+          </div>
+          <div class="product-info">
+            <h3>Cheese Tart</h3>
+            <p>Tart dengan dasar renyah dan isian keju lembut yang creamy, dipanggang hingga permukaannya keemasan sempurna.</p>
+            <div class="product-footer">
+              <span class="price">Rp 30.000</span>
+              <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20memesan%20Cheese%20Tart" class="btn-order"
+                target="_blank">Order</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="gallery" id="galeri">
+    <div class="container">
+
+      <p class="section-tag">Gallery</p>
+      <h2 class="section-title">Tuylacake Moments</h2>
+      <p class="section-subtitle">Suasana hangat dan kelezatan artisan yang selalu terasa di setiap sudut bakery kami.</p>
+
+      <div class="gallery-grid">
+        <img src="placeholder-galeri1-interior-bakery.jpg" alt="Interior Tuylacake Bakery yang hangat dan elegan" class="gallery-img" onclick="bukaModal(this.src)" />
+        <img src="placeholder-galeri2-fresh-pastry.jpg" alt="Fresh pastry yang baru dipanggang di Tuylacake" class="gallery-img" onclick="bukaModal(this.src)" />
+        <img src="placeholder-galeri3-cake-display.jpg" alt="Cake display premium Tuylacake" class="gallery-img" onclick="bukaModal(this.src)" />
+      </div>
+
+    </div>
+  </section>
+
+  <section class="testimonials" id="testimoni">
+    <div class="container">
+
+      <p class="section-tag">Ulasan Pelanggan</p>
+      <h2 class="section-title">Apa Kata Mereka?</h2>
+      <p class="section-subtitle">Kepercayaan pelanggan adalah resep utama kami sejak 1945.</p>
+
+      <div class="testimonial-grid">
+
+        <div class="testimonial-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>
+            "Chocolate cake-nya benar-benar lembut dan tidak terlalu manis. Rasanya premium, cocok untuk acara spesial keluarga kami."
+          </blockquote>
+          <div class="reviewer-info">
+            <div class="avatar">AR</div>
+            <div>
+              <div class="reviewer-name">Anita R.</div>
+              <div class="reviewer-title">Pelanggan Setia</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>
+            "Croissant-nya renyah banget di luar tapi lembut di dalam, benar-benar terasa seperti bakery Eropa asli. Selalu jadi menu sarapan favorit."
+          </blockquote>
+          <div class="reviewer-info">
+            <div class="avatar">DP</div>
+            <div>
+              <div class="reviewer-name">Dimas P.</div>
+              <div class="reviewer-title">Food Enthusiast</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>
+            "Saya pesan red velvet cake untuk ulang tahun, packaging-nya rapi dan elegan, rasanya pun tidak mengecewakan. Highly recommended!"
+          </blockquote>
+          <div class="reviewer-info">
+            <div class="avatar">SN</div>
+            <div>
+              <div class="reviewer-name">Sinta N.</div>
+              <div class="reviewer-title">Pelanggan Sejak 2023</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="how-to-order" id="cara-order">
+    <div class="container">
+
+      <p class="section-tag">Cara Pemesanan</p>
+      <h2 class="section-title">3 Langkah Mudah Memesan</h2>
+      <p class="section-subtitle">Nikmati cake dan pastry premium kami dengan proses pemesanan yang praktis.</p>
+
+      <div class="steps-grid">
+
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <div class="step-icon"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+              <polyline points="9 22 9 12 15 12 15 22"></polyline>
+            </svg></div>
+          <h3>Pilih Produk</h3>
+          <p>Jelajahi koleksi signature cake, cupcake, dan pastry kami, lalu pilih yang paling sesuai dengan selera Anda.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <div class="step-icon"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg></div>
+          <h3>Hubungi Kami</h3>
+          <p>Chat via WhatsApp untuk melakukan pemesanan, konsultasi rasa, atau tanya ketersediaan produk favorit Anda.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <div class="step-icon"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg></div>
+          <h3>Nikmati Pesanan</h3>
+          <p>Pesanan Anda akan disiapkan dengan penuh perhatian dan siap dinikmati bersama orang-orang tersayang.</p>
+        </div>
+
+      </div>
+
+      <div class="order-cta">
+        <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20memesan%20di%20Tuylacake%20Cake%20%26%20Bakery" class="btn btn-wa btn-large"
+          target="_blank">
+          Chat WhatsApp Sekarang
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="contact" id="kontak">
+    <div class="container">
+
+      <p class="section-tag">Hubungi Kami</p>
+      <h2 class="section-title">Kunjungi atau Hubungi Tuylacake</h2>
+      <p class="section-subtitle">Kami siap membantu Anda menghadirkan momen spesial melalui cake dan pastry premium kami.</p>
+
+      <div class="contact-grid">
+
+        <div class="contact-info">
+
+          <div class="contact-item">
+            <div class="contact-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                </path>
+              </svg></div>
+            <div>
+              <strong>WhatsApp</strong>
+              <a href="https://wa.me/6281234567890" target="_blank">+62 812-3456-7890</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg></div>
+            <div>
+              <strong>Instagram</strong>
+              <a href="https://www.instagram.com/tuylacake" target="_blank">@tuylacake</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg></div>
+            <div>
+              <strong>Alamat</strong>
+              <span>Tuylacake Cake & Bakery<br>Jl. Melati Raya No. 45<br>Kota Bandung, Jawa Barat 40115<br>Indonesia</span>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg></div>
+            <div>
+              <strong>Jam Operasional</strong>
+              <span>Setiap Hari: 07.00 – 21.00<br>Sabtu & Minggu: 07.00 – 22.00</span>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="contact-map">
+          <p class="map-title">Temukan Kami di Maps</p>
+          <p class="map-hint">
+            Tuylacake Cake & Bakery<br>
+            Jl. Melati Raya No. 45, Kota Bandung, Jawa Barat 40115
+          </p>
+
+          <a href="https://maps.google.com/?q=Tuylacake+Cake+Bakery" class="btn-outline-dark" target="_blank">
+            Buka di Google Maps
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand-col">
+          <p class="footer-brand">Tuylacake Cake & Bakery</p>
+          <p class="footer-tagline">Freshly Baked with Love Since 1945.</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="#tentang">About</a>
+          <a href="#produk">Signature</a>
+          <a href="#galeri">Gallery</a>
+          <a href="#kontak">Contact</a>
+        </div>
+
+        <div class="footer-social">
+          <a href="https://wa.me/6281234567890" target="_blank">WhatsApp</a>
+          <a href="https://www.instagram.com/tuylacake" target="_blank">Instagram</a>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+
+        <p>&copy; 2026 Tuylacake Cake & Bakery. All Rights Reserved.</p>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- Modal untuk Gambar ga usah diotak atik -->
+  <div id="modalGambar" class="modal" onclick="tutupModal()">
+    <span class="modal-close">&times;</span>
+    <img class="modal-content" id="imgModal">
+  </div>
+
+  <script>
+    function bukaModal(src) {
+      document.getElementById("modalGambar").style.display = "flex";
+      document.getElementById("imgModal").src = src;
+    }
+    function tutupModal() {
+      document.getElementById("modalGambar").style.display = "none";
+    }
+
+    // Auto-close menu mobile saat link diklik pake js dikit, juga ga usah diotak atik.
+    document.querySelectorAll('nav a').forEach(link => {
+      link.addEventListener('click', () => {
+        document.getElementById("menu-toggle").checked = false;
+      });
+    });
+  </script>
+</body>
+
+</html>
